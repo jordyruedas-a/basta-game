@@ -17,3 +17,6 @@ Atajos: `Espacio` palanca/siguiente, `Esc` cerrar ayuda. Incluye botón **Copiar
 
 ## Licencia
 MIT
+
+## Diseño
+Estilo casino: tragamonedas negra y dorada sobre fondo mostaza.
