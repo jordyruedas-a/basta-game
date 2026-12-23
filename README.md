@@ -2,6 +2,25 @@
 
 Juego de "Basta" (Stop / Tutti Frutti) para dos equipos, en **un solo archivo** (`index.html`). Sin instalar nada: ábrelo en el navegador.
 
+
+<!-- demo -->
+## Así se ve
+
+<p align="center"><img src="docs/media/demo.gif" alt="Las ruedas giran y paran en la misma letra" width="720"></p>
+
+*Al tirar de la palanca las tres ruedas giran y se detienen en la misma letra; empieza la cuenta regresiva.*
+
+| 1. Cómo jugar | 2. Configuración |
+|---|---|
+| <img src="docs/media/01-ayuda.png" alt="Ayuda"> | <img src="docs/media/02-configuracion.png" alt="Configuración de equipos, categorías y letras"> |
+| **3. La palanca** | **4. Letra sorteada** |
+| <img src="docs/media/03-palanca.png" alt="Máquina tragamonedas lista"> | <img src="docs/media/04-letra.png" alt="Tres ruedas con la misma letra"> |
+
+**5. Ronda en curso:** reloj, letra y categorías; quien termina pulsa **¡BASTA!**.
+
+<img src="docs/media/05-ronda.png" alt="Ronda en curso con temporizador y botón BASTA" width="720">
+<!-- /demo -->
+
 ## Cómo funciona
 1. Elige nombres de equipos, rondas, segundos por ronda, categorías y letras permitidas.
 2. Tira de la palanca: las tres ruedas giran como una tragamonedas y **paran las tres en la misma letra** (el "jackpot" de letras).
